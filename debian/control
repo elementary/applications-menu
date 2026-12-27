@@ -3,7 +3,7 @@ Section: x11
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
 Build-Depends: bc,
-               debhelper (>= 10.5.1),
+               debhelper-compat (= 13),
                libadwaita-1-dev,
                libgee-0.8-dev,
                libgranite-7-dev (>= 7.6.0),
