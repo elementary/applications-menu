@@ -13,7 +13,6 @@ Build-Depends: bc,
                libwingpanel-9-dev,
                libzeitgeist-2.0-dev,
                meson (>= 0.46.1),
-               pkg-config,
                valac (>= 0.32.1)
 Standards-Version: 4.1.1
 Homepage: https://github.com/elementary/applications-menu
