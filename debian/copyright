@@ -23,14 +23,14 @@ Copyright: 2011 Maxwell Barvian <maxwell@elementaryos.org>
            2014 Madelynn May <madelynn.r.may@gmail.com>
 License: GPL-3.0+
 
-Files: lib/synapse-core/*
+Files: src/synapse-core/*
 Copyright: 2010-2014 Michal Hruby <michal.mhr@gmail.com>
            2011 Alberto Aldegheri <albyrock87+dev@gmail.com>
            2013 Tom Beckmann <tom@elementaryos.org>
            2014 Rico Tzschichholz <ricotz@ubuntu.com>
 License: LGPL-2.1+
 
-Files: lib/synapse-plugins/*
+Files: src/synapse-plugins/*
 Copyright: 2010-2012, 2014 Michal Hruby <michal.mhr@gmail.com>
            2010 Igor S. Mandrigin <i@mandrigin.ru>
            2010-2011 Alberto Aldegheri <albyrock87+dev@gmail.com>
