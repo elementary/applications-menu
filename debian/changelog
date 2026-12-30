@@ -1,3 +1,9 @@
+io.elementary.applications-menu (9.0.0) jammy; urgency=medium
+
+  * Release 9.0.0 (#733)
+
+ -- elementary <builds@elementary.io>  Wed, 30 Dec 2026 00:35:34 +0000
+
 io.elementary.applications-menu (8.0.4) jammy; urgency=medium
 
   * Release 8.0.4 (#696)
